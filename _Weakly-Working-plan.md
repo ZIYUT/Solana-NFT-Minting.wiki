@@ -1,0 +1,1 @@
+Weakly Working plan for Solana NFT minting project by Ziyu Tian
