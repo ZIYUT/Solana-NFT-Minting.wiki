@@ -39,8 +39,3 @@ This week, I’ll start the Solana NFT minting project by setting up the blockch
 - Challenz app code reviewed, integration points identified.
 - System design drafted to guide the project.
 - Week 1 progress report and plan for Week 2.
-
-## Notes
-- All work will use Solana’s free test network (no costs).
-- I’ll focus on the NFT minting function and code review this week.
-- I’ll discuss progress and get feedback from you on Day 5 to ensure we’re on track.
