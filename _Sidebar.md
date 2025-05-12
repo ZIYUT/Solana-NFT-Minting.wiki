@@ -2,6 +2,6 @@
 
 - [Home](Home)
 - <details>
-  <summary>Weekly Working Plan</summary>
+  <summary>Weekly Work Plan</summary>
   - [Week 1 Work Plan](Week-1-Work-Plan)
   </details>
