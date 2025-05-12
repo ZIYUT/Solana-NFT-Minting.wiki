@@ -1,4 +1,4 @@
 # Wiki Navigation
 
 - [Home](Home)
-- [Weekly Working Plan](Weekly-Working-Plan)
+- [Weekly Work Plan](Weekly-Work-Plan)
