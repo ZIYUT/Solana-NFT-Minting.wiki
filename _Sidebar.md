@@ -6,4 +6,6 @@
 
   - [Week 1 Work Plan](Week-1-Work-Plan)
 
+  - [Week 2 Work Plan](Week-2-Work-Plan)
+
   </details>
