@@ -1,5 +1,3 @@
-# Week 6 Work Plan: Solana NFT Minting for Challenz App
-
 ## Overview
 Last week, I designed and built the database for NFTs, checked the front-end design, and planned to enable users to pay for NFT minting gas fee while the NFTs remain in our company wallet. This week, I’ll focus on connecting the backend NFT minting feature to the mobile app and exploring how to let users pay the minting fee using the Phantom app. The main priority is integrating the backend with the frontend, followed by setting up the mobile app connection and exploring Phantom payment. The goal is to enable NFT minting in the mobile app and plan for secure payment.
 
